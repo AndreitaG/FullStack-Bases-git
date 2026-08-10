@@ -15,3 +15,11 @@ o
 ```
 git add index.html README.md
 ```
+- seleccionar los archivos
+
+## 3. Asignar una descripción a los archivos 
+
+
+```
+git commit -m "proyecto base"
+```
